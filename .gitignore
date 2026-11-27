@@ -1,0 +1,10 @@
+.gradle/
+.gradle-user/
+build/
+.local/
+.idea/
+.vscode/
+*.iml
+.env
+src/main/resources/application-local.properties
+
